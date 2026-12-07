@@ -1,6 +1,6 @@
 # STATE.md — Project Status
 
-**Last Updated:** 2026-11-03  
+**Last Updated:** 2026-12-07  
 **Vault:** `psti8-sex-bias-review`
 
 ---

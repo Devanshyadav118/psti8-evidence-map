@@ -29,3 +29,4 @@ Every prompt given to an agent for this project is saved here before it runs.
 | 23 | [23_muse_gpu_sync_and_esm2_650m_dms.md](23_muse_gpu_sync_and_esm2_650m_dms.md) | Reconcile 14 paywalled studies, sync main, audit GPU, run full ESM-2 650M DMS on PST-29 | Meta Muse | Muse Spark | done | 2026-11-03 | `caec78e` |
 | 24 | [24_integrate_esm2_650m_and_compile_docx.md](24_integrate_esm2_650m_and_compile_docx.md) | Integrate ESM-2 650M metrics into manuscript and variant tables, compile submission .docx | Meta Muse | Muse Spark | done | 2026-11-06 | `7ece7ec` |
 | 25 | [25_antigravity_project_context_briefing.md](25_antigravity_project_context_briefing.md) | Antigravity project context briefing — full PSTi8 state, open items, and working rules | Antigravity | Gemini 3.8 Flash (High) | running | 2026-11-06 | - |
+| 26 | [26_hii.md](26_hii.md) | Greeting "hii" | Claude Code | anthropic/claude-sonnet-5.5 | running | 2026-12-07 | - |
